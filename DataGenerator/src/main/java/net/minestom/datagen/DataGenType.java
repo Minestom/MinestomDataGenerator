@@ -35,7 +35,6 @@ public enum DataGenType {
 
     ATTRIBUTES("attribute", new AttributeGenerator()),
     BLOCKS("block", new BlockGenerator()),
-    BLOCK_SOUND_TYPES("block_sound_type", new BlockSoundTypeGenerator()),
     ENTITIES("entity_type", new EntityGenerator()),
     FEATURE_FLAGS("feature_flag", new FeatureFlagGenerator()),
     FLUIDS("fluid", new FluidGenerator()),
@@ -50,6 +49,7 @@ public enum DataGenType {
 
     BANNER_PATTERNS("banner_pattern", new GenericResourceGenerator("banner_pattern")),
     BIOMES("worldgen/biome", new GenericResourceGenerator("worldgen/biome")),
+    BLOCK_SOUND_SETS("block_sound_set", new GenericResourceGenerator("block_sound_set")),
     BLOCK_STATE_PROVIDERS("worldgen/block_state_provider", new GenericResourceGenerator("worldgen/block_state_provider")),
     BLOCK_TRANSFORMERS("block_transformer", new GenericResourceGenerator("block_transformer")),
     CAT_VARIANTS("cat_variant", new GenericResourceGenerator("cat_variant")),
@@ -63,6 +63,7 @@ public enum DataGenType {
     DECORATED_POT_PATTERNS("decorated_pot_pattern", new GenericResourceGenerator("decorated_pot_pattern")),
     DIALOGS("dialog", new GenericResourceGenerator("dialog")),
     DIMENSION_TYPES("dimension_type", new GenericResourceGenerator("dimension_type")),
+    DISPENSE_BEHAVIORS("dispense_behavior", new GenericResourceGenerator("dispense_behavior")),
     ENCHANTMENTS("enchantment", new GenericResourceGenerator("enchantment")),
     FROG_VARIANTS("frog_variant", new GenericResourceGenerator("frog_variant")),
     JUKEBOX_SONGS("jukebox_song", new GenericResourceGenerator("jukebox_song")),
