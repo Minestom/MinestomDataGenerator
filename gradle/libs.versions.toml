@@ -4,7 +4,7 @@ metadata.format.version = "1.1"
 gson = "2.15.0"
 minecraft = "26.3"
 
-loom = "1.16-SNAPSHOT"
+loom = "1.19-SNAPSHOT"
 nmcp = "1.6.2"
 
 [libraries]
