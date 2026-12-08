@@ -9,12 +9,11 @@ public final class FluidGenerator extends DataGenerator {
     public JsonObject generate() {
         JsonObject fluids = new JsonObject();
         var registry = BuiltInRegistries.FLUID;
-        var itemRegistry = BuiltInRegistries.ITEM;
         for (var fluid : registry) {
             final var location = registry.getKey(fluid);
             JsonObject fluidJson = new JsonObject();
             fluidJson.addProperty("id", registry.getId(fluid));
-            fluidJson.addProperty("bucketId", itemRegistry.getKey(fluid.getBucket()).toString());
+            fluidJson.addProperty("bucketId", fluid.getBucket().identifier().toString());
             fluids.add(location.toString(), fluidJson);
         }
         return fluids;
